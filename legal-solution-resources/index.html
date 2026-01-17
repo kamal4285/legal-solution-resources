@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind css practice</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="max-w-6xl mx-auto">
+    <section>
+        <nav class="mt-12">
+            <div class="flex items-center justify-between max-w-">
+                <div class="flex text-stone-950">
+                    <img src="images/logo2.png" alt="">
+                </div>
+                <div>
+                    <ul class="flex max-w-lg items-center gap-5 text-gray-500">
+                        <li>Home</li>
+                        <li>Services <span>></span></li>
+                        <li>Cases <span>></span></li>
+                        <li>Blogs <span>></span></li>
+                        <li>Contact Us <span>></span></li>
+                    </ul>
+                </div>
+                <button class="bg-[#B68C5A] text-white py-4 px-7 rounded-lg text-lg font-semibold">Free Consultation</button>
+            </div>
+        </nav>
+        <div class="h-[550px] mx-auto mt-12 bg-[url(images/banner.png)] flex justify-center items-center">
+            <div class="max-w-2xl text-center">
+                <h1 class="text-white font-bold text-center text-6xl">We Provide Effentive Legal Solutions</h1>
+                <p class="text-gray-200 mt-5 mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                <div class="flex justify-between">
+                    <input class="bg-white text-gray-500 w-lg rounded-lg pl-3" type="text" value="Search Your Service">
+                    <button class="bg-[#B68C5A] text-white py-4 px-9 rounded-lg text-lg font-semibold">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="mt-28 mb-16 text-center">
+            <h1 class="text-5xl font-extrabold text-gray-700">The Legal Practice Area</h1>
+            <p class="text-gray-500 mt-4">There are many variations of passages of Lorem Ipsum available, but the majority have <br>
+            suffered alteration in some form, by injected humour</p>
+        </div>
+        <div class="grid grid-cols-3">
+            <div class="flex flex-col p-16 items-center text-center border-b border-gray-300">
+                <img class="w-16 h-16 mb-4" src="images/business.png" alt="">
+                <h2 class="font-extrabold text-3xl text-gray-600">Business Law</h2>
+                <p class="text-gray-500 mt-4 mb-4">There are many variations of 
+                passages of Lorem Ipsum 
+                available, but the majority have 
+                suffered alteration in some 
+                form, by injected humour.</p>
+                <i class="fa-solid fa-circle-arrow-right text-[#B68C5A] text-2xl"></i>
+            </div>
+            <div class="flex flex-col p-16 items-center text-center border border-gray-300 bg-gradient-to-b from-gray-100 via-white">
+                <img class="w-16 h-16 mb-4" src="images/criminal.png" alt="">
+                <h2 class="font-extrabold text-3xl text-gray-600">Criminal Law</h2>
+                <p class="text-gray-500 mt-4 mb-4">There are many variations of 
+                passages of Lorem Ipsum 
+                available, but the majority have 
+                suffered alteration in some 
+                form, by injected humour.</p>
+                <i class="fa-solid fa-circle-arrow-right text-[#B68C5A] text-2xl"></i>
+            </div>
+            <div class="flex flex-col p-16 items-center text-center border-b border-gray-300">
+                <img class="w-16 h-16 mb-4" src="images/child.png" alt="">
+                <h2 class="font-extrabold text-3xl text-gray-600">Child Support</h2>
+                <p class="text-gray-500 mt-4 mb-4">There are many variations of 
+                passages of Lorem Ipsum 
+                available, but the majority have 
+                suffered alteration in some 
+                form, by injected humour.</p>
+                <i class="fa-solid fa-circle-arrow-right text-[#B68C5A] text-2xl"></i>
+            </div>
+            <div class="flex flex-col p-16 items-center text-center border-e border-gray-300">
+                <img class="w-16 h-16 mb-4" src="images/education.png" alt="">
+                <h2 class="font-extrabold text-3xl text-gray-600">Education</h2>
+                <p class="text-gray-500 mt-4 mb-4">There are many variations of 
+                passages of Lorem Ipsum 
+                available, but the majority have 
+                suffered alteration in some 
+                form, by injected humour</p>
+                <i class="fa-solid fa-circle-arrow-right text-[#B68C5A] text-2xl"></i>
+            </div>
+            <div class="flex flex-col p-16 items-center text-center">
+                <img class="w-16 h-16 mb-4" src="images/divorce.png" alt="">
+                <h2 class="font-extrabold text-3xl text-gray-600">Divorce Law</h2>
+                <p class="text-gray-500 mt-4 mb-4">There are many variations of 
+                passages of Lorem Ipsum 
+                available, but the majority have 
+                suffered alteration in some 
+                form, by injected humour.</p>
+                <i class="fa-solid fa-circle-arrow-right text-[#B68C5A] text-2xl"></i>
+            </div>
+            <div class="flex flex-col p-16 items-center text-center border-s border-gray-300">
+                <img class="w-16 h-16 mb-4" src="images/tax.png" alt="">
+                <h2 class="font-extrabold text-3xl text-gray-600">Tax Law</h2>
+                <p class="text-gray-500 mt-4 mb-4">There are many variations of 
+                passages of Lorem Ipsum 
+                available, but the majority have 
+                suffered alteration in some 
+                form, by injected humour</p>
+                <i class="fa-solid fa-circle-arrow-right text-[#B68C5A] text-2xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="mt-28 mb-16 text-center">
+            <h1 class="text-5xl font-bold text-gray-700">What Our Client Say</h1>
+            <p class="text-gray-500 mt-4">There are many variations of passages of Lorem Ipsum available, but the majority have <br>
+            suffered alteration in some form, by injected humour</p>
+        </div>
+        <div class="h-[500px] px-20 bg-[url(images/banner.png)] flex flex-col justify-center items-center text-white rounded-lg text-center">
+            <img class="w-16 h-16 mb-6 rounded-[50px]" src="images/kamal.jpg" alt="">
+            <h4 class="text-3xl font-bold mb-2">Kamal Chandra Barman</h4>
+            <h5 class="text-2xl font-semibold text-gray-200">Web Devloper</h5>
+            <p class="text-gray-200 mt-5 mb-5">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin <br>
+            literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney <br>
+            College in Virginia, looked up one of the more obscure Latin words, consectetur.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="mt-28 mb-16 text-center">
+            <h1 class="text-5xl font-bold text-gray-700">Frequently Asked Any Questions</h1>
+            <p class="text-gray-500 mt-4">There are many variations of passages of Lorem Ipsum available, but the majority have <br>
+            suffered alteration in some form, by injected humour.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-10">
+            <div class="grid grid-rows-5 gap-y-3 items-center">
+                <div class="row-span-2 bg-gray-100 rounded-lg px-6 py-5">
+                    <div class="flex justify-between">
+                        <h1 class="text-2xl font-bold text-gray-700">1. Are application fee waivers available?</h1> <span class="text-2xl font-bold text-gray-700">-</span>
+                    </div>
+                    <p class="text-lg">There are many variations of passages of Lorem Ipsum 
+                    available, but the majority have suffered alteration in some 
+                    form, by injected humour.</p>
+                </div>
+                <div class="flex justify-between bg-gray-100 rounded-lg px-6 py-5">
+                    <h1 class="text-2xl font-bold text-gray-700">1. Are application fee waivers available?</h1> <span class="text-2xl font-bold text-gray-700">+</span>
+                </div>
+                <div class="flex justify-between bg-gray-100 rounded-lg px-6 py-5">
+                    <h1 class="text-2xl font-bold text-gray-700">1. Are application fee waivers available?</h1> <span class="text-2xl font-bold text-gray-700">+</span>
+                </div>
+                <div class="flex justify-between bg-gray-100 rounded-lg px-6 py-5">
+                    <h1 class="text-2xl font-bold text-gray-700">1. Are application fee waivers available?</h1> <span class="text-2xl font-bold text-gray-700">+</span>
+                </div>
+            </div>
+            <div>
+                <img src="images/faq.png" alt="">
+            </div>
+        </div>
+    </section>
+</body>
+</html>
